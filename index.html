@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio del curso Inserción a la Vida Universitaria (I.V.U.) de Juan David Puerta Prado, estudiante de Tecnología en Desarrollo de Software en la Universidad del Valle, sede Yumbo.">
+    <meta name="author" content="Juan David Puerta Prado">
+    <title>Portafolio I.V.U. | Juan David Puerta Prado · Univalle Yumbo</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🏴‍☠️%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pirata+One&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="tema-morado">
+
+    <!-- Fondo animado decorativo -->
+    <div class="fondo-animado" aria-hidden="true">
+        <span class="burbuja b1"></span>
+        <span class="burbuja b2"></span>
+        <span class="burbuja b3"></span>
+        <span class="burbuja b4"></span>
+        <span class="burbuja b5"></span>
+    </div>
+
+    <!-- Barra de navegación -->
+    <header class="barra">
+        <a class="marca" href="#vista-principal" onclick="irA('inicio'); return false;">
+            🏴‍☠️ <span>Portafolio I.V.U.</span>
+        </a>
+        <nav class="menu" aria-label="Navegación principal">
+            <button class="menu-enlace activo" data-vista="inicio" onclick="irA('inicio')">Inicio</button>
+            <button class="menu-enlace" data-vista="clases" onclick="irA('clases')">Clases</button>
+            <button class="menu-enlace" data-vista="actividades" onclick="irA('actividades')">Actividades</button>
+            <button class="menu-enlace" data-vista="fuentes" onclick="irA('fuentes')">Fuentes</button>
+        </nav>
+        <button id="btn-engranaje" class="boton-engranaje" onclick="abrirPanel()" aria-label="Abrir panel de ajustes" aria-expanded="false">⚙️</button>
+    </header>
+
+    <main>
+
+        <!-- ================= VISTA PRINCIPAL ================= -->
+        <section id="vista-principal" class="vista" data-vista="inicio">
+            <div class="zona">
+
+                <div class="hero">
+                    <div>
+                        <p class="saludo">Portafolio I.V.U. · 2026</p>
+                        <h1>Juan David<br>Puerta Prado</h1>
+                        <p class="hero-sub">Tecnología en Desarrollo de Software<br>Universidad del Valle · Sede Yumbo</p>
+                        <ul class="chips">
+                            <li class="chip">Primer semestre</li>
+                            <li class="chip">18 años</li>
+                            <li class="chip">Yumbo, Valle del Cauca</li>
+                        </ul>
+                        <div class="hero-botones">
+                            <button class="boton-grande" onclick="irA('clases')">Ver mis clases</button>
+                            <button class="boton-grande boton-fantasma" onclick="irA('actividades')">Ver mis actividades</button>
+                        </div>
+                    </div>
+                    <figure class="hero-foto">
+                        <!-- FLECHA ANIMADA -->
+                        <div class="indicacion-click">
+                            <span>¡Haz clic!</span>
+                            <div class="flecha-animada"></div>
+                        </div>
+                        <button class="foto-boton" onclick="abrirModalFoto(this)" aria-label="Ampliar imagen de portada">
+                            <img src="manga1.jpg" alt="Ilustración de portada del portafolio">
+                        </button>
+                    </figure>
+                </div>
+
+                <section class="panel" aria-labelledby="titulo-intro">
+                    <div class="panel-cabecera">
+                        <h2 id="titulo-intro">Introducción</h2>
+                    </div>
+                    <div class="panel-cuerpo">
+                        <p>Este portafolio fue creado como evidencia para el curso de Inserción a la Vida Universitaria (I.V.U.). Aquí recopilo mi proceso de adaptación, las clases vistas, las actividades realizadas y mi experiencia general en la Universidad del Valle, sede Yumbo, en el programa de Tecnología en Desarrollo de Software.</p>
+                        <p>El sitio está organizado en tres vistas —inicio, clases y actividades—, y añade una sección de fuentes y otra de justificación técnica para que quien lo lea entienda no solo qué aprendí, sino también cómo y por qué construí la página de esta manera.</p>
+                    </div>
+                </section>
+
+                <div class="fila-inicio">
+                    <section class="panel" aria-labelledby="titulo-bio">
+                        <div class="panel-cabecera">
+                            <h2 id="titulo-bio">Mi biografía</h2>
+                        </div>
+                        <div class="panel-cuerpo">
+                            <p>Mi nombre es Juan David Puerta Prado. Tengo 18 años y vivo en el barrio Bellavista, en Yumbo (Valle del Cauca). Nací en Cali, Colombia. Mi comida favorita es la salchipapa, me gusta la música —en especial la salsa—, los videojuegos, y mi celebración favorita del año es la Navidad.</p>
+                            <p>Escogí la carrera de Tecnología en Desarrollo de Software principalmente porque me gustan los aparatos electrónicos y también por las oportunidades del campo laboral. En este primer semestre descubrí que programar exige paciencia, pero también creatividad: cada error es una pista para encontrar la solución.</p>
+                        </div>
+                    </section>
+                    <figure class="panel col-foto">
+                        <button class="foto-boton" onclick="abrirModalFoto(this)" aria-label="Ampliar fotografía personal">
+                            <img src="inicio2.jpeg">
+                        </button>
+                    </figure>
+                </div>
+
+                <figure class="frase">
+                    <blockquote>
+                        <p>«Si no arriesgas, no puedes crear un futuro.»</p>
+                    </blockquote>
+                    <figcaption>— Monkey D. Luffy</figcaption>
+                    <p class="frase-nota">La elegí porque programar también es arriesgarse a equivocarse y volver a intentarlo.</p>
+                </figure>
+                <section class="panel" id="justificacion" aria-labelledby="titulo-justificacion">
+            <div class="panel-cabecera">
+                <h2 id="titulo-justificacion">Justificación técnica</h2>
+            </div>
+            <div class="panel-cuerpo">
+                <p>Construí este portafolio desde cero, sin plantillas ni generadores de páginas, porque el proyecto debía demostrar lo que aprendí en el curso. Estas fueron mis decisiones:</p>
+                <div class="herramientas">
+                    <article class="herramienta">
+                        <span class="herramienta-icono" aria-hidden="true">&lt;/&gt;</span>
+                        <h3>HTML5</h3>
+                        <p>Organicé el contenido con etiquetas semánticas (<em>header</em>, <em>main</em>, <em>section</em>, <em>article</em>, <em>footer</em>) en lugar de llenar la página de <em>div</em>. Así el documento tiene una estructura lógica, mejora la accesibilidad para lectores de pantalla y facilita el mantenimiento.</p>
+                    </article>
+                    <article class="herramienta">
+                        <span class="herramienta-icono" aria-hidden="true">#</span>
+                        <h3>CSS3</h3>
+                        <p>Diseñé la identidad visual con variables de color, tipografías de Google Fonts, Grid y Flexbox para la maquetación, y <em>media queries</em> para que la página funcione en celular, tablet y computador. Las animaciones del fondo, las burbujas y las flechas las hice con <em>@keyframes</em> y transiciones.</p>
+                    </article>
+                    <article class="herramienta">
+                        <span class="herramienta-icono" aria-hidden="true">{ }</span>
+                        <h3>JavaScript</h3>
+                        <p>Con JavaScript agregué la interactividad: cambiar entre vistas, abrir y cerrar el modal con las fichas completas, mostrar el botón flotante al hacer scroll, controlar el panel de ajustes (tema claro/oscuro y color), manejar la música y enviar el buzón por correo.</p>
+                    </article>
+                    <!-- TARJETA MODIFICADA CON LO QUE PEDISTE -->
+                    <article class="herramienta">
+                        <span class="herramienta-icono" aria-hidden="true">📺</span>
+                        <h3>Apoyo con IA y Videos</h3>
+                        <p>Para armar esto no voy a mentir: me apoyé del uso de la inteligencia artificial y también de videos de redes sociales como YouTube para entender bien cómo funcionaban los modales, las transiciones y la lógica del JavaScript. Le preguntaba a la IA cómo hacer ciertas cosas o por qué me daba error, y con base en esas explicaciones yo escribía y acomodaba el código a mi manera. No fue copiar y pegar, sino ir armándolo paso a paso.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel" id="fuentes" aria-labelledby="titulo-fuentes">
+            <div class="panel-cabecera">
+                <h2 id="titulo-fuentes">Fuentes y referencias</h2>
+            </div>
+            <div class="panel-cuerpo">
+                <p>Cito estas fuentes en las reflexiones de mi bitácora y las reúno aquí para que cualquier lector pueda consultarlas. Las referencias siguen el formato APA (autor, año, título y editorial):</p>
+                <ol class="lista-fuentes">
+                    <li>Allen, D. (2001). <cite>Getting Things Done: The Art of Stress-Free Productivity</cite>. Penguin.</li>
+                    <li>Bourdieu, P. (1997). <cite>Razones prácticas. Sobre la teoría de la acción</cite>. Anagrama.</li>
+                    <li>Brown, P. C., Roediger, H. L. y McDaniel, M. A. (2014). <cite>Make It Stick: The Science of Successful Learning</cite>. Harvard University Press.</li>
+                    <li>Carlino, P. (2005). <cite>Escribir, leer y aprender en la universidad. Una introducción a la alfabetización académica</cite>. Fondo de Cultura Económica.</li>
+                    <li>Damasio, A. R. (1994). <cite>Descartes' Error: Emotion, Reason, and the Human Brain</cite>. Putnam.</li>
+                    <li>Ebbinghaus, H. (1885). <cite>Über das Gedächtnis: Untersuchungen zur experimentellen Psychologie</cite>. Duncker &amp; Humblot.</li>
+                    <li>Goleman, D. (1995). <cite>Emotional Intelligence</cite>. Bantam Books.</li>
+                    <li>Kolb, D. A. (1984). <cite>Experiential Learning: Experience as the Source of Learning and Development</cite>. Prentice-Hall.</li>
+                    <li>Lazarus, R. S. y Folkman, S. (1984). <cite>Stress, Appraisal, and Coping</cite>. Springer.</li>
+                    <li>Levitin, D. J. (2006). <cite>This Is Your Brain on Music: The Science of a Human Obsession</cite>. Dutton.</li>
+                    <li>Newport, C. (2016). <cite>Deep Work: Rules for Focused Success in a Distracted World</cite>. Grand Central Publishing.</li>
+                    <li>Selye, H. (1956). <cite>The Stress of Life</cite>. McGraw-Hill.</li>
+                    <li>Tinto, V. (1993). <cite>Leaving College: Rethinking the Causes and Cures of Student Attrition</cite> (2.ª ed.). University of Chicago Press.</li>
+                    <li>Wenger, E. (1998). <cite>Communities of Practice: Learning, Meaning, and Identity</cite>. Cambridge University Press.</li>
+                </ol>
+            </div>
+        </section>
+
+    </div>
+</section>
+<!-- ================= VISTA CLASES ================= -->
+<section id="vista-clases" class="vista oculto" data-vista="clases">
+    <div class="zona">
+        <header class="cabecera-vista">
+            <p class="kicker">Bitácora de aprendizaje</p>
+            <h1>Mis clases</h1>
+            <p class="bajada">Nueve sesiones, nueve aprendizajes. En cada tarjeta está la explicación de la clase, mi reflexión personal y la fuente que la respalda.</p>
+            <figure class="banner-vista">
+                <button class="foto-boton" onclick="abrirModalFoto(this)" aria-label="Ampliar imagen de mis clases">
+                    <img src="misclases.jpeg" alt="Registro gráfico de mis clases en Univalle Yumbo">
+                </button>
+            </figure>
+            <button class="boton-grande boton-fantasma" onclick="irA('inicio')">← Volver al inicio</button>
+        </header>
+
+        <div class="bitacora">
+            <div class="bitacora-cabecera">
+                <h2 class="titulo-bitacora">Las 9 sesiones</h2>
+                <span class="contador">9 clases</span>
+            </div>
+            <div class="lista-clases">
+
+                <!-- CLASE 1 -->
+                <article class="tarjeta-clase" role="button" tabindex="0" onclick="abrirModal(this)" aria-label="Abrir ficha de la clase 1">
+                    <div class="media-clase">
+                        <img src="clase1.jpeg" alt="Foto de la clase 1">
+                    </div>
+                    <div class="info-clase">
+                        <span class="etiqueta-clase">Clase 1</span>
+                        <h3>Clase 1</h3>
+                        <p class="reflexion">Esta primera sesión fue más que todo para conocer cómo iba a ser el curso y qué herramientas maneja la Dintev. Sirvió para ubicarnos desde el inicio, saber qué recursos ofrece la universidad para orientarnos y no arrancar el primer semestre tan perdidos, algo que Vincent Tinto señala como clave para integrarse y adaptarse bien a la educación superior.</p>
+                        <p class="fuente-clase"><strong>Fuente:</strong> Tinto (1993).</p>
+                        <span class="ver-mas">Ver ficha completa →</span>
+                    </div>
+                </article>
+
+                <!-- CLASE 2 -->
+                <article class="tarjeta-clase" role="button" tabindex="0" onclick="abrirModal(this)" aria-label="Abrir ficha de la clase 2">
+                    <div class="media-clase">
+                        <img src="clase2.jpeg" alt="Foto de la clase 2">
+                    </div>
+                    <div class="info-clase">
+                        <span class="etiqueta-clase">Clase 2</span>
+                        <h3>Clase 2</h3>
+                        <p class="reflexion">Con el diagnóstico inicial del código QR vimos la importancia de revisar cómo está uno emocionalmente antes de meterse de lleno en las entregas, un punto que Daniel Goleman relaciona con la autoconciencia. También hicimos una matriz semanal que me pareció muy práctica porque partir las metas del semestre por semanas baja el estrés y muestra que apoyarse entre compañeros hace todo más llevadero.</p>
+                        <p class="fuente-clase"><strong>Fuente:</strong> Goleman (1995).</p>
+                        <span class="ver-mas">Ver ficha completa →</span>
+                    </div>
+                </article>
+
+                <!-- CLASE 3 -->
+                <article class="tarjeta-clase" role="button" tabindex="0" onclick="abrirModal(this)" aria-label="Abrir ficha de la clase 3">
+                    <div class="media-clase">
+                        <img src="clase3.jpeg" alt="Foto de la clase 3">
+                    </div>
+                    <div class="info-clase">
+                        <span class="etiqueta-clase">Clase 3</span>
+                        <h3>Clase 3</h3>
+                        <p class="reflexion">Relacionar cómo trabaja el cerebro con la lógica de programación me ayudó a entender que uno no rinde solo a punta de técnica: como explica Antonio Damasio, las emociones y la razón van juntas cuando uno toma decisiones. De nada sirve saber programar si uno se frustra rápido; por eso herramientas como System Reboot y Break Loop sirven para hacer una pausa cuando uno se bloquea con el código.</p>
+                        <p class="fuente-clase"><strong>Fuente:</strong> Damasio (1994).</p>
+                        <span class="ver-mas">Ver ficha completa →</span>
+                    </div>
+                </article>
+
+                <!-- CLASE 4 -->
+                <article class="tarjeta-clase" role="button" tabindex="0" onclick="abrirModal(this)" aria-label="Abrir ficha de la clase 4">
+                    <div class="media-clase">
+                        <img src="clase4.jpeg" alt="Foto de la clase 4">
+                    </div>
+                    <div class="info-clase">
+                        <span class="etiqueta-clase">Clase 4</span>
+                        <h3>Clase 4</h3>
+                        <p class="reflexion">En esta clase revisamos cómo reaccionamos ante la presión de las materias. A partir de la diferencia entre eustrés y distrés que plantea Hans Selye, noté que muchas veces el celular, las redes o ponerse a jugar funcionan como una excusa para evadir pendientes, pero al final acumulan más trabajo. Dormir mejor y tener un método claro para estudiar pesa mucho más de lo que parece.</p>
+                        <p class="fuente-clase"><strong>Fuente:</strong> Selye (1956).</p>
+                        <span class="ver-mas">Ver ficha completa →</span>
+                    </div>
+                </article>
+
+                <!-- CLASE 5 -->
+                <article class="tarjeta-clase" role="button" tabindex="0" onclick="abrirModal(this)" aria-label="Abrir ficha de la clase 5">
+                    <div class="media-clase">
+                        <img src="clase5.jpeg" alt="Foto de la clase 5">
+                    </div>
+                    <div class="info-clase">
+                        <span class="etiqueta-clase">Clase 5</span>
+                        <h3>Clase 5</h3>
+                        <p class="reflexion">Aquí me quedó claro que procrastinar no se soluciona bajando aplicaciones, sino dejando de gastar horas en cosas sin sentido donde uno cree que está haciendo algo pero no avanza. Siguiendo la idea de trabajo profundo (Deep Work) de Cal Newport, revisar los perfiles de rendimiento me sirvió para notar cuándo me distraigo sin darme cuenta y confirmar que un horario claro funciona mejor que cualquier app.</p>
+                        <p class="fuente-clase"><strong>Fuente:</strong> Newport (2016).</p>
+                        <span class="ver-mas">Ver ficha completa →</span>
+                    </div>
+                </article>
+
+                <!-- CLASE 6 -->
+                <article class="tarjeta-clase" role="button" tabindex="0" onclick="abrirModal(this)" aria-label="Abrir ficha de la clase 6">
+                    <div class="media-clase">
+                        <img src="clase6.jpeg" alt="Foto de la clase 6">
+                    </div>
+                    <div class="info-clase">
+                        <span class="etiqueta-clase">Clase 6</span>
+                        <h3>Clase 6</h3>
+                        <p class="reflexion">Aprendí que leer por encima o repasar a última hora da la falsa impresión de que uno ya se sabe el tema, pero después se olvida rápido. Usar estudio activo con repetición espaciada (según la curva del olvido de Hermann Ebbinghaus) y práctica de recuperación (de Peter Brown, Henry Roediger y Mark McDaniel) ayuda a retener mejor; además, vimos cómo usar la IA para sacar preguntas de repaso sin que haga el trabajo por uno.</p>
+                        <p class="fuente-clase"><strong>Fuentes:</strong> Ebbinghaus (1885); Brown, Roediger y McDaniel (2014).</p>
+                        <span class="ver-mas">Ver ficha completa →</span>
+                    </div>
+                </article>
+
+                <!-- CLASE 7 -->
+                <article class="tarjeta-clase" role="button" tabindex="0" onclick="abrirModal(this)" aria-label="Abrir ficha de la clase 7">
+                    <div class="media-clase">
+                        <img src="clase7.jpeg" alt="Foto de la clase 7">
+                    </div>
+                    <div class="info-clase">
+                        <span class="etiqueta-clase">Clase 7</span>
+                        <h3>Clase 7</h3>
+                        <p class="reflexion">Aunque esta clase fue virtual, conocer cómo funciona por dentro la Universidad del Valle —desde el Consejo Superior y la Rectoría hasta las Vicerrectorías y los trámites estudiantiles— ayuda a sentirse más ubicado. Como dice Pierre Bourdieu, entender cómo se mueve la institución y qué canales tiene permite defenderse solo y saber a dónde ir cuando uno necesita hacer una vuelta académica.</p>
+                        <p class="fuente-clase"><strong>Fuente:</strong> Bourdieu (1997).</p>
+                        <span class="ver-mas">Ver ficha completa →</span>
+                    </div>
+                </article>
+
+                <!-- CLASE 8 -->
+                <article class="tarjeta-clase" role="button" tabindex="0" onclick="abrirModal(this)" aria-label="Abrir ficha de la clase 8">
+                    <div class="media-clase">
+                        <img src="clase8.jpeg" alt="Foto de la clase 8">
+                    </div>
+                    <div class="info-clase">
+                        <span class="etiqueta-clase">Clase 8</span>
+                        <h3>Clase 8</h3>
+                        <p class="reflexion">Trabajar en grupo sobre la Política de Investigación de Univalle me mostró que la universidad no es solo ir a clase y entregar talleres, sino también un espacio donde se investiga y se crean cosas nuevas. Con la idea de comunidades de práctica de Etienne Wenger, revisar esto con compañeros me dejó con curiosidad de mirar más adelante algún semillero relacionado con software o tecnología.</p>
+                        <p class="fuente-clase"><strong>Fuente:</strong> Wenger (1998).</p>
+                        <span class="ver-mas">Ver ficha completa →</span>
+                    </div>
+                </article>
+
+                <!-- CLASE 9 -->
+                <article class="tarjeta-clase" role="button" tabindex="0" onclick="abrirModal(this)" aria-label="Abrir ficha de la clase 9">
+                    <div class="media-clase">
+                        <img src="clase9.jpeg" alt="Foto de la clase 9">
+                    </div>
+                    <div class="info-clase">
+                        <span class="etiqueta-clase">Clase 9</span>
+                        <h3>Clase 9</h3>
+                        <p class="reflexion">Hicimos un alto para revisar si el curso venía cumpliendo lo que esperábamos y analizar por qué a veces baja el rendimiento académico. También repasamos el orden de las normas desde el Consejo Superior y lo que plantea Paula Carlino sobre la alfabetización académica: en ingeniería y desarrollo de software no basta con saber programar, también hay que saber leer bien y documentar lo que uno hace.</p>
+                        <p class="fuente-clase"><strong>Fuente:</strong> Carlino (2005).</p>
+                        <span class="ver-mas">Ver ficha completa →</span>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ================= VISTA ACTIVIDADES ================= -->
+        <section id="vista-actividades" class="vista oculto" data-vista="actividades">
+            <div class="zona">
+                <header class="cabecera-vista">
+                    <p class="kicker">Talleres y tareas</p>
+                    <h1>Mis actividades</h1>
+                    <p class="bajada">Ocho actividades que complementaron las sesiones: aquí quedó registrado qué hice y qué me dejó cada una.</p>
+                    <figure class="banner-vista">
+                        <button class="foto-boton" onclick="abrirModalFoto(this)" aria-label="Ampliar imagen de mis actividades">
+                            <img src="actividades.png" alt="Registro gráfico de mis actividades en Univalle Yumbo">
+                        </button>
+                    </figure>
+                    <button class="boton-grande boton-fantasma" onclick="irA('inicio')">← Volver al inicio</button>
+                </header>
+
+                <div class="bitacora">
+                    <div class="bitacora-cabecera">
+                        <h2 class="titulo-bitacora">Las 8 actividades</h2>
+                        <span class="contador">8 actividades</span>
+                    </div>
+                    <div class="lista-clases">
+
+                        <!-- ACTIVIDAD 1 -->
+                        <article class="tarjeta-clase" role="button" tabindex="0" onclick="abrirModal(this)" aria-label="Abrir ficha de la actividad 1">
+                            <!-- Aquí el stopPropagation para que solo se abra la foto -->
+                            <div class="media-clase" onclick="event.stopPropagation(); abrirModalFoto(this)">
+                                <img src="actividad1.jpeg" alt="Foto de la actividad 1">
+                            </div>
+                            <div class="info-clase">
+                                <span class="etiqueta-clase">Actividad 1</span>
+                                <h3>Actividad 1</h3>
+                                <p class="reflexion">En esta primera actividad llenamos el cuestionario y la tabla de Excel para sacar el gráfico de estilos de aprendizaje —basado en el modelo de Kolb y los estilos de Honey y Alonso—, y mi resultado principal fue el estilo reflexivo. Me sirvió para ver que tiendo a analizar y observar bien antes de actuar, lo cual me ayuda a entender mejor los temas cuando me tomo el tiempo de revisarlos con calma.</p>
+                                <span class="ver-mas">Ver ficha completa →</span>
+                            </div>
+                        </article>
+
+                        <!-- ACTIVIDAD 2 -->
+                        <article class="tarjeta-clase" role="button" tabindex="0" onclick="abrirModal(this)" aria-label="Abrir ficha de la actividad 2">
+                            <div class="media-clase" onclick="event.stopPropagation(); abrirModalFoto(this)">
+                                <img src="actividad2.jpeg" alt="Foto de la actividad 2">
+                            </div>
+                            <div class="info-clase">
+                                <span class="etiqueta-clase">Actividad 2</span>
+                                <h3>Actividad 2</h3>
+                                <p class="reflexion">En esta actividad en grupo usamos la música para hablar de emociones y concentración. En mi parte trabajé con 'Mi Desengaño' de Papo Sánchez, que me genera algo de melancolía pero también bastante relajación por lo instrumental. Además, conecté esto con lo que plantea Daniel Levitin sobre cómo el cerebro procesa la música y con lo que uso según el momento: salsa suave para calmarme o concentrarme, y hip-hop o rap como Alcolirykoz cuando necesito subir la energía y motivarme.</p>
+                                <span class="ver-mas">Ver ficha completa →</span>
+                            </div>
+                        </article>
+
+                        <!-- ACTIVIDAD 3 -->
+                        <article class="tarjeta-clase" role="button" tabindex="0" onclick="abrirModal(this)" aria-label="Abrir ficha de la actividad 3">
+                            <div class="media-clase" onclick="event.stopPropagation(); abrirModalFoto(this)">
+                                <img src="actividad3.jpeg" alt="Foto de la actividad 3">
+                            </div>
+                            <div class="info-clase">
+                                <span class="etiqueta-clase">Actividad 3</span>
+                                <h3>Actividad 3</h3>
+                                <p class="reflexion">Con esta actividad analizamos situaciones del día a día para ver cómo nos afecta el estrés de la universidad y qué emociones aparecen cuando hay presión. Retomando a Richard Lazarus y Susan Folkman sobre la evaluación del estrés y las formas de afrontamiento, pude identificar mejor qué cosas me disparan la tensión y qué hacer para manejarla antes de dejarme acumular de pendientes.</p>
+                                <span class="ver-mas">Ver ficha completa →</span>
+                            </div>
+                        </article>
+
+                        <!-- ACTIVIDAD 4 -->
+                        <article class="tarjeta-clase" role="button" tabindex="0" onclick="abrirModal(this)" aria-label="Abrir ficha de la actividad 4">
+                            <div class="media-clase" onclick="event.stopPropagation(); abrirModalFoto(this)">
+                                <img src="actividad4.jpeg" alt="Foto de la actividad 4">
+                            </div>
+                            <div class="info-clase">
+                                <span class="etiqueta-clase">Actividad 4</span>
+                                <h3>Actividad 4</h3>
+                                <p class="reflexion">Esta actividad la hice registrando mi propia rutina durante una semana completa en modalidad virtual. Me di cuenta de que paso bastante tiempo jugando, viendo TikToks, series o anime, y que acostarme tarde me afecta la hora de levantarme. Tomando la lógica de gestión del tiempo y Deep Work de Cal Newport, me puse metas concretas para dormir cerca de las 12:30 a. m., bajarle dos horas al celular y dedicar al menos una hora diaria a estudiar o practicar programación antes de ponerme a jugar, organizando mis bloques alrededor de las clases de las 6:30 p. m.</p>
+                                <span class="ver-mas">Ver ficha completa →</span>
+                            </div>
+                        </article>
+
+                        <!-- ACTIVIDAD 5 -->
+                        <article class="tarjeta-clase" role="button" tabindex="0" onclick="abrirModal(this)" aria-label="Abrir ficha de la actividad 5">
+                            <div class="media-clase" onclick="event.stopPropagation(); abrirModalFoto(this)">
+                                <img src="actividad5.jpeg" alt="Foto de la actividad 5">
+                            </div>
+                            <div class="info-clase">
+                                <span class="etiqueta-clase">Actividad 5</span>
+                                <h3>Actividad 5</h3>
+                                <p class="reflexion">En esta dinámica grupal revisamos herramientas digitales para organizar el estudio, apoyándonos en enfoques de productividad y organización personal como los de David Allen (Getting Things Done). Me sirvió para comprobar que tener un lugar donde anotar tareas y priorizar lo importante evita que uno se enrede cuando se juntan varias entregas en la semana.</p>
+                                <span class="ver-mas">Ver ficha completa →</span>
+                            </div>
+                        </article>
+
+                        <!-- ACTIVIDAD 6 -->
+                        <article class="tarjeta-clase" role="button" tabindex="0" onclick="abrirModal(this)" aria-label="Abrir ficha de la actividad 6">
+                            <div class="media-clase" onclick="event.stopPropagation(); abrirModalFoto(this)">
+                                <img src="actividad6.jpeg" alt="Foto de la actividad 6">
+                            </div>
+                            <div class="info-clase">
+                                <span class="etiqueta-clase">Actividad 6</span>
+                                <h3>Actividad 6</h3>
+                                <p class="reflexion">Aunque no fue una actividad entregable, estuvo buena porque revisamos el documento oficial del proyecto curricular de Tecnología en Desarrollo de Software de Univalle. Ahí miramos cuánto dura la carrera, cuál es el perfil ocupacional y qué líneas de investigación tiene, lo que me ayudó a tener claro el horizonte de mi formación más allá de las materias del primer semestre.</p>
+                                <span class="ver-mas">Ver ficha completa →</span>
+                            </div>
+                        </article>
+
+                        <!-- ACTIVIDAD 7 -->
+                        <article class="tarjeta-clase" role="button" tabindex="0" onclick="abrirModal(this)" aria-label="Abrir ficha de la actividad 7">
+                            <div class="media-clase" onclick="event.stopPropagation(); abrirModalFoto(this)">
+                                <img src="actividad7.jpeg" alt="Foto de la actividad 7">
+                            </div>
+                            <div class="info-clase">
+                                <span class="etiqueta-clase">Actividad 7</span>
+                                <h3>Actividad 7</h3>
+                                <p class="reflexion">En esta exposición revisamos la ruta en la página de la Universidad del Valle hasta llegar al Reglamento Estudiantil de Pregrado (Acuerdo No. 009 de 1997, documento normativo oficial de la institución). Me tocó explicar su objetivo principal —actualizar las normas académicas, derechos y deberes— junto con datos clave como la escala de notas de 0.0 a 5.0 (mínima 3.0), las fechas para adicionar o cancelar materias, el bajo rendimiento y los plazos del trabajo de grado.</p>
+                                <span class="ver-mas">Ver ficha completa →</span>
+                            </div>
+                        </article>
+
+                        <!-- ACTIVIDAD 8 -->
+                        <article class="tarjeta-clase" role="button" tabindex="0" onclick="abrirModal(this)" aria-label="Abrir ficha de la actividad 8">
+                            <div class="media-clase" onclick="event.stopPropagation(); abrirModalFoto(this)">
+                                <img src="actividad8.jpeg" alt="Foto de la actividad 8">
+                            </div>
+                            <div class="info-clase">
+                                <span class="etiqueta-clase">Actividad 8</span>
+                                <h3>Actividad 8</h3>
+                                <p class="reflexion">Esta actividad fue muy práctica porque configuramos una firma formal en el correo institucional de Gmail, siguiendo las pautas de comunicación institucional y netiqueta académica de la universidad. Entré a la configuración y dejé armada mi firma con mis datos y un diseño en rojo y negro para que salga automáticamente al final de cada correo que envíe.</p>
+                                <span class="ver-mas">Ver ficha completa →</span>
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="pie-pagina">
+        <p class="pie-nombre">Juan David Puerta Prado</p>
+        <p>Tecnología en Desarrollo de Software · Universidad del Valle, sede Yumbo</p>
+        <p class="pie-tec">Hecho con HTML5, CSS3 y JavaScript · 2026</p>
+    </footer>
+
+    <button id="btn-flotante" class="boton-flotante" onclick="irA('inicio')">↑ Volver al inicio</button>
+
+    <!-- Panel de ajustes -->
+    <aside id="panel-lateral" class="panel-lateral" aria-label="Ajustes de la página" aria-hidden="true">
+        <button class="cerrar-panel" onclick="cerrarPanel()" aria-label="Cerrar ajustes">×</button>
+
+        <h3>Ajustes de la página</h3>
+        <button id="btn-color" class="boton-panel" onclick="cambiarColor()">🍊 Tema naranja</button>
+        <button id="btn-modo" class="boton-panel" onclick="cambiarModo()">🌑 Modo oscuro</button>
+
+        <hr class="separador-panel">
+
+        <h3>Música de fondo</h3>
+        <p class="nota-panel">Suena bajito mientras navegas. Puedes pausarla cuando quieras.</p>
+        <button id="btn-musica" class="boton-panel boton-enviar" onclick="toggleMusica()">🎵 Reproducir música</button>
+
+        <hr class="separador-panel">
+
+        <h3>Buzón de quejas y sugerencias</h3>
+        <form onsubmit="enviarQueja(event)">
+            <label class="sr-only" for="asunto-queja">Asunto</label>
+            <input type="text" id="asunto-queja" placeholder="Asunto" maxlength="80" required class="input-queja">
+            <label class="sr-only" for="mensaje-queja">Mensaje</label>
+            <textarea id="mensaje-queja" placeholder="Escribe tu queja o sugerencia..." maxlength="600" required class="textarea-queja"></textarea>
+            <button type="submit" class="boton-panel boton-enviar">✉️ Enviar por correo</button>
+            <p class="nota-panel">Se abrirá tu aplicación de correo con el mensaje listo para enviar.</p>
+        </form>
+    </aside>
+
+    <!-- Ventana modal -->
+    <div id="modal-tarjeta" class="modal" role="dialog" aria-modal="true" aria-label="Ficha ampliada">
+        <div class="modal-contenido" id="contenido-modal">
+            <button class="boton-cerrar" onclick="cerrarModal()" aria-label="Cerrar ventana">×</button>
+            <div id="modal-cuerpo"></div>
+        </div>
+    </div>
+
+    <!-- Sonidos -->
+    <audio id="audio-golpe" src="golpe.mp3" preload="auto"></audio>
+    <audio id="musica-fondo" src="fondoms.mp3" loop preload="none"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
